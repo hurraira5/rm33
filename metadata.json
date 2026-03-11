@@ -1,0 +1,5 @@
+{
+  "name": "Fuse Multi-Tenant Restaurant System",
+  "description": "A comprehensive multi-tenant restaurant management system with dynamic branding, smart delivery routing, and real-time order tracking.",
+  "requestFramePermissions": ["geolocation"]
+}
